@@ -1,1 +1,12 @@
+jkomd\aplicacion\ConfiguracionFactory.class
+jkomd\presentacion\PeliculaConsola.class
+jkomd\infraestructura\PeliculaRepositorio.class
+jkomd\presentacion\PeliculaSalida.class
+jkomd\presentacion\PeliculaHTML.class
+jkomd\aplicacion\PeliculaRepositorioFactory.class
 jkomd\App.class
+jkomd\infraestructura\PeliculaRepositorioTXT.class
+jkomd\dominio\Pelicula.class
+jkomd\infraestructura\PeliculaRepositorioJSON$1.class
+jkomd\dominio\Configuracion.class
+jkomd\infraestructura\PeliculaRepositorioJSON.class

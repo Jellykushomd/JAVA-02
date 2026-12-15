@@ -1,5 +1,4 @@
-{
-  "peliculas": [
+  [
     { "codigo": "PEL01", "titulo": "Inception", "genero": "Ciencia ficción", "anio": 2010, "precioAlquiler": 3.50, "stockDisponible": 4, "estado": "disponible" },
     { "codigo": "PEL02", "titulo": "The Godfather", "genero": "Drama", "anio": 1972, "precioAlquiler": 2.50, "stockDisponible": 0, "estado": "agotada" },
     { "codigo": "PEL03", "titulo": "Spirited Away", "genero": "Animación", "anio": 2001, "precioAlquiler": 3.00, "stockDisponible": 3, "estado": "disponible" },
@@ -11,4 +10,3 @@
     { "codigo": "PEL09", "titulo": "Amélie", "genero": "Romance", "anio": 2001, "precioAlquiler": 2.25, "stockDisponible": 2, "estado": "disponible" },
     { "codigo": "PEL10", "titulo": "Whiplash", "genero": "Drama", "anio": 2014, "precioAlquiler": 3.00, "stockDisponible": 1, "estado": "disponible" }
   ]
-}

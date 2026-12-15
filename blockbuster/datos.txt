@@ -1,0 +1,5 @@
+PEL01;Inception;Ciencia ficción;2010;3.50;4;disponible
+PEL02;The Godfather;Drama;1972;2.50;0;agotada
+PEL03;Spirited Away;Animación;2001;3.00;3;disponible
+PEL04;Parasite;Suspenso;2019;3.25;2;disponible
+PEL05;Interstellar;Ciencia ficción;2014;3.50;5;disponible

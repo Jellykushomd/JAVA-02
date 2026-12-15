@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Blockbuster Digital</title>
+    <style>
+        body { font-family: Arial; margin: 30px; }
+        h1 { color: #003399; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid black; padding: 8px; text-align: left; }
+        th { background-color: #003399; color: #FFCC00; }
+    </style>
+</head>
+<body>
+    <h1>Catálogo Blockbuster Digital</h1>
+    </ListaPeliculas>
+</body>
+</html>

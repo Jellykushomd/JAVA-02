@@ -1,0 +1,9 @@
+[
+  {
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "Peliculas.json",
+    "tipoSalida": "HTML",
+    "nombreArchivoHTML": "salida.html",
+    "nombrePlantillaHTML": "plantillaHTML.txt"
+  }
+]
