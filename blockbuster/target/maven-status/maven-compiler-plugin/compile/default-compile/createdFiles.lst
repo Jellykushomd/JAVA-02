@@ -1,6 +1,6 @@
 jkomd\aplicacion\ConfiguracionFactory.class
 jkomd\infraestructura\PeliculaRepositorio.class
-jkomd\presentacion\PeliculaSalidaVentana.class
+jkomd\presentacion\PeliculaVentana.class
 jkomd\aplicacion\PeliculaRepositorioFactory.class
 jkomd\App.class
 jkomd\dominio\Pelicula.class
@@ -13,5 +13,6 @@ jkomd\presentacion\PeliculaTabla$1.class
 jkomd\presentacion\PeliculaSalida.class
 jkomd\presentacion\PeliculaHTML.class
 jkomd\infraestructura\PeliculaRepositorioTXT.class
+jkomd\aplicacion\PeliculaSalidaFactory.class
 jkomd\infraestructura\PeliculaRepositorioJSON.class
 jkomd\infraestructura\PeliculaRepositorioDB.class

@@ -1,6 +1,6 @@
 {
   "tipoEntrada" : "DB",
-  "tipoSalida" : "Consola",
+  "tipoSalida" : "Ventana",
   "nombreArchivo": "datos/datos.txt",
   "plantillaHTML" : "formatos/plantillaHTML.txt",
   "DBUrl" : "jdbc:mysql://localhost:3308/blockbusterbd",
