@@ -1,0 +1,21 @@
+services:
+  blockbuster:
+    build: ../..
+    depends_on:
+      - mysql
+    volumes:
+      - ../../config.docker.json:/app/config.json:ro,Z
+    command: ["sleep","infinity"]
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: blockbusterbd
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_USER: admin
+      MYSQL_PASSWORD: admin
+    ports:
+      - "3308:3306"
+    volumes:
+      - data_mysql:/var/lib/mysql
+volumes:
+  data_mysql:

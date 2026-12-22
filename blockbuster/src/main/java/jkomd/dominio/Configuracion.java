@@ -1,23 +1,29 @@
 package jkomd.dominio;
 
 public class Configuracion {
-    private String tipoArchivo;
-    private String nombreArchivo;
+    private String tipoEntrada;
     private String tipoSalida;
-    private String nombreArchivoHTML;
-    private String nombrePlantillaHTML;
+    private String nombreArchivo;
+    private String plantillaHTML;
+    private String DBUrl;
+    private String DBUser;
+    private String DBPassword;
 
-    public Configuracion(String tipoArchivo, String nombreArchivo, String tipoSalida, String nombreArchivoHTML, String nombrePlantillaHTML) {
-        this.tipoArchivo = tipoArchivo;
-        this.nombreArchivo = nombreArchivo;
+    public Configuracion(String tipoEntrada, String tipoSalida, String nombreArchivo, String plantillaHTML, String DBUrl, String DBUser, String DBPassword) {
+        this.tipoEntrada = tipoEntrada;
         this.tipoSalida = tipoSalida;
-        this.nombreArchivoHTML = nombreArchivoHTML;
-        this.nombrePlantillaHTML = nombrePlantillaHTML;
+        this.nombreArchivo = nombreArchivo;
+        this.plantillaHTML = plantillaHTML;
+        this.DBUrl = DBUrl;
+        this.DBUser = DBUser;
+        this.DBPassword = DBPassword;
     }
 
-    public String getTipoArchivo() { return tipoArchivo; }
-    public String getNombreArchivo() { return nombreArchivo; }
+    public String getTipoEntrada() { return tipoEntrada; }
     public String getTipoSalida() { return tipoSalida; }
-    public String getNombreArchivoHTML() { return nombreArchivoHTML; }
-    public String getNombrePlantillaHTML() { return nombrePlantillaHTML; }
+    public String getNombreArchivo() { return nombreArchivo; }
+    public String getPlantillaHTML() { return plantillaHTML; }
+    public String getDBUrl() { return DBUrl; }
+    public String getDBUser() { return DBUser; }
+    public String getDBPass() { return DBPassword; }
 }

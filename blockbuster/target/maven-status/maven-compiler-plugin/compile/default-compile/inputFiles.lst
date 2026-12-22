@@ -1,11 +1,16 @@
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\aplicacion\ConfiguracionFactory.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\aplicacion\PeliculaRepositorioFactory.java
+C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\aplicacion\PeliculaSalidaFactory.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\App.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\dominio\Configuracion.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\dominio\Pelicula.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\infraestructura\PeliculaRepositorio.java
+C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\infraestructura\PeliculaRepositorioDB.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\infraestructura\PeliculaRepositorioJSON.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\infraestructura\PeliculaRepositorioTXT.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\presentacion\PeliculaConsola.java
+C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\presentacion\PeliculaFormulario.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\presentacion\PeliculaHTML.java
 C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\presentacion\PeliculaSalida.java
+C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\presentacion\PeliculaSalidaVentana.java
+C:\Users\jetza\JAVA-02\blockbuster\src\main\java\jkomd\presentacion\PeliculaTabla.java

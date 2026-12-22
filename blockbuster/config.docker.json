@@ -1,0 +1,9 @@
+{
+  "tipoEntrada" : "DB",
+  "tipoSalida" : "Consola",
+  "nombreArchivo": "datos/datos.txt",
+  "plantillaHTML" : "formatos/plantillaHTML.txt",
+  "DBUrl" : "jdbc:mysql://mysql:3306/blockbusterbd",
+  "DBUser" : "admin",
+  "DBPassword" : "admin"
+}

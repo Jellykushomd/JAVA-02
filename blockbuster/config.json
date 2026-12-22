@@ -1,9 +1,9 @@
-[
-  {
-    "tipoArchivo": "JSON",
-    "nombreArchivo": "Peliculas.json",
-    "tipoSalida": "HTML",
-    "nombreArchivoHTML": "salida.html",
-    "nombrePlantillaHTML": "plantillaHTML.txt"
-  }
-]
+{
+  "tipoEntrada" : "DB",
+  "tipoSalida" : "Consola",
+  "nombreArchivo": "datos/datos.txt",
+  "plantillaHTML" : "formatos/plantillaHTML.txt",
+  "DBUrl" : "jdbc:mysql://localhost:3308/blockbusterbd",
+  "DBUser" : "admin",
+  "DBPassword" : "admin"
+}
